@@ -1,0 +1,26 @@
+{
+
+  "navbar": {
+
+    "logo": "Naqla Sehia",
+    "home": "Home",
+    "products": "Products",
+    "contact": "Contact",
+    "about": "About",
+    "login": "Login"
+  },
+
+
+  "card": {
+    "addToCart": "Add to Cart"
+  },
+
+  "errorMsg":  "Network Error",
+
+  "noProducts": "No Products To Show",
+
+  "footer": {
+    "description" : "Copyright 2025 © Naqla Sehia. All Right Reserved."
+  }
+
+}
